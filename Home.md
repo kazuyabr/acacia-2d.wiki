@@ -1,16 +1,16 @@
-Welcome to Kaetram development wiki! Kaetram takes its roots from the
-BrowserQuest (BQ) prototype displayed by Mozilla in 2012. The entirety of the
-code has been rewritten from scratch and optimized for a larger-scale project.
-Though our assets are still predominantly originating from BQ, our respect also
-goes out to other BQ expansions such as the Asky team whom have provided us with
-a much larger list of assets in the form of 2D pixel art.
+Bem-vindo à wiki de desenvolvimento do Kaetram! O Kaetram tem suas raízes no
+protótipo BrowserQuest (BQ) apresentado pela Mozilla em 2012. Todo o código
+foi reescrito do zero e otimizado para um projeto de maior escala.
+Embora nossos recursos ainda sejam predominantemente originados do BQ, nosso respeito também
+se estende a outras expansões do BQ, como a equipe Asky, que nos forneceu
+uma lista muito maior de recursos na forma de arte pixel 2D.
 
-What was once initially an idea to create a 2D cross-platform MMORPG evolved
-into a game-engine capable of providing developers and non-developers with the
-ability to create their own version as they desire and quickly deploy. As of
-currently, Kaetram is currently being refactored to provide future developers
-and users with a more stable and straightforward experience when attempting to
-deploy their own version. This wiki will provide documentation regarding various
-aspects of the game, as well as explanation for certain design choices.
-Discussion is encouraged, and we highly suggest joining our
-[Discord server](https://discord.gg/dgzDGXyPcA)!
+O que inicialmente era uma ideia de criar um MMORPG multiplataforma 2D evoluiu
+para um motor de jogo capaz de fornecer aos desenvolvedores e não desenvolvedores a
+capacidade de criar sua própria versão como desejarem e implantar rapidamente. Atualmente,
+o Kaetram está sendo refatorado para fornecer aos futuros desenvolvedores
+e usuários uma experiência mais estável e direta ao tentar
+implantar sua própria versão. Esta wiki fornecerá documentação sobre vários
+aspectos do jogo, bem como explicações para certas escolhas de design.
+A discussão é incentivada, e sugerimos fortemente que você se junte ao nosso
+[servidor Discord](https://discord.gg/dgzDGXyPcA)!
