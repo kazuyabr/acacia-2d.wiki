@@ -1,4 +1,4 @@
-# Guia de Mapa do Acacia
+# Guia de Mapa do Kaetram
 
 O Kaetram usa o editor de mapas [Tiled](https://www.mapeditor.org) para gerenciar facilmente grandes mapas de tiles. Suportamos uma grande quantidade dos recursos do editor Tiled. Isso inclui rotações, ferramentas de polígono e animações. O programa funciona através do posicionamento em camadas de pedaços de uma folha de tiles em uma tela, esses pedaços (representados por suas dimensões em pixels, por exemplo, 16x16, 32x32, etc) são colocados um por um para produzir uma imagem. Uma vez que o mapa foi criado de acordo com o gosto do autor, ele é analisado pelo parser do Kaetram e todos os dados necessários são compactados de forma organizada.
 
